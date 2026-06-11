@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Engineering Self-Learning Roadmap</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛰️</text></svg>"
+    />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="header-inner">
+        <div class="title-block">
+          <h1 id="app-title">Engineering Self-Learning Roadmap</h1>
+          <p id="app-subtitle" class="subtitle"></p>
+        </div>
+        <div class="header-actions">
+          <button id="theme-toggle" class="btn ghost" title="Toggle light/dark" aria-label="Toggle theme">
+            <span class="theme-icon">☾</span>
+          </button>
+        </div>
+      </div>
+
+      <section class="overview" aria-label="Overall progress">
+        <div class="overview-stats">
+          <div class="stat">
+            <span class="stat-value" id="stat-done">0</span>
+            <span class="stat-label">lectures done</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value" id="stat-total">0</span>
+            <span class="stat-label">total lectures</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value" id="stat-hours">0h</span>
+            <span class="stat-label">of <span id="stat-hours-total">0h</span> done</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value" id="stat-streak">0</span>
+            <span class="stat-label">day streak</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value" id="stat-last">—</span>
+            <span class="stat-label">last studied</span>
+          </div>
+        </div>
+        <div class="overall-bar">
+          <div class="bar-track">
+            <div class="bar-fill" id="overall-fill"></div>
+          </div>
+          <span class="bar-pct" id="overall-pct">0%</span>
+        </div>
+        <div class="toolbar">
+          <button class="btn" id="export-btn">Export backup</button>
+          <button class="btn" id="import-btn">Import backup</button>
+          <button class="btn danger" id="reset-btn">Reset progress</button>
+          <input type="file" id="import-file" accept="application/json" hidden />
+        </div>
+      </section>
+    </header>
+
+    <main id="roadmap" class="roadmap"></main>
+
+    <footer class="app-footer">
+      <p>
+        Progress is saved locally in this browser and weighted by hours, so a 24h course counts far more than a 1h video.
+        Click a course to expand its individual lectures. Use <strong>Export backup</strong> to keep a copy or move it to
+        another device. Lectures are for concepts - skip the problem sets and exams.
+      </p>
+    </footer>
+
+    <script src="curriculum.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
