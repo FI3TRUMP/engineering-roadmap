@@ -420,7 +420,7 @@
 
     const titleEl = document.createElement("div");
     titleEl.className = "lecture-title";
-    titleEl.appendChild(titleNode(l.title, l.url || r.url, cb.id));
+    titleEl.appendChild(titleNode(l.title, l.url, cb.id));
 
     const hrs = document.createElement("span");
     hrs.className = "lecture-hours";
